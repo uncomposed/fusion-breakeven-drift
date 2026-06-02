@@ -1,0 +1,6 @@
+{
+  "title": "Fusion breakeven promise drift",
+  "description": "Repo-style package containing a chart, source dataset, and reproduction script.",
+  "final_chart": "figures/fusion_breakeven_drift_4x3.png",
+  "data": "data/fusion_breakeven_drift.csv"
+}
